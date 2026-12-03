@@ -4,14 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "subspec-fuse"
-version = "0.1.0"
+version = "0.2.0"
 description = "Shared subspace-guided hyperspectral fusion"
 readme = "README.md"
 requires-python = ">=3.10"
-dependencies = ["numpy>=1.24", "torch>=2.1", "scipy>=1.10"]
+dependencies = ["torch>=2.1"]
 
-[project.scripts]
-subspec-fuse = "subspec_fuse.cli:main"
 
 [tool.setuptools.packages.find]
 include = ["subspec_fuse*"]

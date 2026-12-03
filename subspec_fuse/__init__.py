@@ -3,22 +3,21 @@ from collections.abc import Mapping
 
 import torch
 
-from ._core.snt_fire_rcdd_slim import SlimReconstruction, Variant
-from ._core.unified_math_observation import Observation, from_reference
+from .model import SubSpecFuse
+from .observation import Observation, from_reference
 
 TASKS = ("pan", "rgb", "msi")
 
 
 def build_model(checkpoint=None, *, device="cpu"):
     """Build the shared paper configuration and optionally load its frozen weights."""
-    model = SlimReconstruction(Variant(snt="exact", fire="F3", rcdd="R5")).to(device)
+    model = SubSpecFuse().to(device)
     if checkpoint is not None:
         payload = torch.load(checkpoint, map_location="cpu", weights_only=True)
         if not isinstance(payload, Mapping):
             raise ValueError("Expected a state dict or an archived shared checkpoint.")
         state = payload["models"]["shared"] if "models" in payload else payload.get("weights", payload)
         model.load_state_dict(state, strict=True)
-    model.set_residual_stage(True)
     return model.eval()
 
 
