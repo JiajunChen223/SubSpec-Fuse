@@ -1,0 +1,67 @@
+{
+  "configuration": {
+    "snt": "exact",
+    "dfr": "F3",
+    "grsr": "R5",
+    "svnt_transfer": "full"
+  },
+  "release_changes": "Relative imports and removal of the legacy sys.path bootstrap. Public entry points are separate.",
+  "modules": {
+    "snt_fire_rcdd_slim.py": {
+      "original_sha256": "73da465b941dafd8cf58f63607e30a718c5d23b4a1ba10896800077d318ec026",
+      "matched_registered_plan": true
+    },
+    "snt_fire_rcdd_slim_snt.py": {
+      "original_sha256": "eef6bc53802137ea04c754b83781be3a9d29a38287c72e4ae9aacf3da284b4e8",
+      "matched_registered_plan": true
+    },
+    "snt_fire_rcdd_slim_fire.py": {
+      "original_sha256": "4b18195127c0fd4bc65574b3efbd17ea21276be7c16df37c09cd591b980290c1",
+      "matched_registered_plan": true
+    },
+    "snt_fire_rcdd_slim_rcdd.py": {
+      "original_sha256": "5c3be15f86f15473bba3cba2507209aa60a5a8a8333f2d61e289d9eb8d551a0b",
+      "matched_registered_plan": true
+    },
+    "fire_demix_variants.py": {
+      "original_sha256": "d07c2d49d4ddbba32ef1515bdf997f59cdf305ccd7a8996402b0db20d862675b",
+      "matched_registered_plan": true
+    },
+    "fire_strong_inverse.py": {
+      "original_sha256": "8fd3fd3ef5449d251a393f76a1a1dda84078095572c1fd3643ceb8095ee8cfbc",
+      "matched_registered_plan": true
+    },
+    "dual_snt_en_next_geometry.py": {
+      "original_sha256": "0280a0246dca08bdc145fbefe025d706014a4db10582cf7fdbba146059709dc6",
+      "matched_registered_plan": true
+    },
+    "dual_snt_e_moments.py": {
+      "original_sha256": "f1b7bb2bfccbe9e4f67fd2f177cbd7c15ff1e1ca95a30788560edb83265b234c",
+      "matched_registered_plan": true
+    },
+    "dual_snt_geometry.py": {
+      "original_sha256": "962015050b87375830abccdb559a76df223fb9bc721b4e07be01d8f0d5e83bbc",
+      "matched_registered_plan": true
+    },
+    "dual_snt_common.py": {
+      "original_sha256": "6015015ab7ff1178e311da068df58ea2f9617d25a155381c5bea1c0a5851ea98",
+      "matched_registered_plan": true
+    },
+    "dual_gram_reduction_model.py": {
+      "original_sha256": "8bd67a35a9c579a1947a44aa16c15cd1796666d6297f66377d02d12bfa82c195",
+      "matched_registered_plan": false
+    },
+    "unified_second_gram.py": {
+      "original_sha256": "e403ca28a135c7346ac10f67a08a52a20ebf108c1b47d8fee054fd4810bb5771",
+      "matched_registered_plan": true
+    },
+    "unified_math_geometry.py": {
+      "original_sha256": "d1cf4e18e12e297b71ead5aa74a77f26527766d5b643c99e446b51796330a99a",
+      "matched_registered_plan": false
+    },
+    "unified_math_observation.py": {
+      "original_sha256": "947eb9810c2065b7167acfafb36d6954f2d31e3b36dcb67b6eb008c19ff32ceb",
+      "matched_registered_plan": true
+    }
+  }
+}
